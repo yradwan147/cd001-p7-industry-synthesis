@@ -1,0 +1,18 @@
+{
+  "model": "RandomForestClassifier",
+  "best_params": {
+    "max_depth": 6,
+    "max_features": "sqrt",
+    "n_estimators": 200
+  },
+  "held_out_scores": {
+    "accuracy": 0.9473684210526315,
+    "precision": 0.9285714285714286,
+    "recall": 0.9285714285714286,
+    "f1": 0.9285714285714286,
+    "roc_auc": 0.994047619047619,
+    "pr_auc": 0.9907435551052572
+  },
+  "screening_threshold": 0.31495454287339464,
+  "screening_precision_at_99r": 0.875
+}
